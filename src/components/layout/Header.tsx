@@ -36,6 +36,9 @@ export default function Header() {
           <Link href="/" style={{ color: "#374151" }}>
             Home
           </Link>
+          <Link href="/counter" style={{ color: "#374151" }}>
+            Counter
+          </Link>
           <a
             href="/api/health"
             target="_blank"
